@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161920,100:0d1117&height=175&text=Aether&fontSize=54&fontColor=f4f5f7&fontAlignY=43&desc=All-in-One%20%C2%B7%20Web%20%C2%B7%20Chat%20%C2%B7%20Play%20%C2%B7%20Games&descSize=17&descColor=9ca3af&descAlignY=68&animation=fadeIn" alt="Aether — All-in-One Android App: Web, Chat, Play & Games" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161920,100:0d1117&height=175&text=%E1%B4%80%E1%B4%87%E1%B4%9B%CA%9C%E1%B4%87%CA%80&fontSize=58&fontColor=f4f5f7&fontAlignY=43&desc=All-in-One%20%C2%B7%20Web%20%C2%B7%20Chat%20%C2%B7%20Play%20%C2%B7%20Games&descSize=16&descColor=9ca3af&descAlignY=68&animation=fadeIn" alt="Aether (ᴀᴇᴛʜᴇʀ) — All-in-One Android App: Web, Chat, Play & Games" width="100%" />
 
 <br />
 
@@ -10,7 +10,7 @@
 
 <br />
 
-**Official release-only distribution channel for [Aether](https://aether-official-app.web.app) — the pure-black AMOLED all-in-one Android app for Web, Chat, Play & Games.**  
+**Official release-only distribution channel for [ᴀᴇᴛʜᴇʀ](https://aether-official-app.web.app) (Aether) — the pure-black AMOLED all-in-one Android app for Web, Chat, Play & Games.**  
 Every APK published here is signed with the permanent production key and verified with SHA-256 checksums.
 
 </div>
@@ -52,7 +52,7 @@ Always verify that your download matches the official package identity and perma
 
 | Field | Official Value |
 | :--- | :--- |
-| **App** | **Aether** (All-in-One: Web · Chat · Play · Games) |
+| **App** | **ᴀᴇᴛʜᴇʀ** (Aether · All-in-One: Web · Chat · Play · Games) |
 | **Package ID** | `com.sudhamoy.aetherbrowser` |
 | **Distribution Repo** | `Sudhamoy-X/Aether-Official` |
 | **Official Website** | `https://aether-official-app.web.app` |
@@ -66,6 +66,6 @@ To report a security issue, please review [SECURITY.md](./SECURITY.md).
 
 <div align="center">
 
-<sub><b>Aether · All-in-One (Web · Chat · Play · Games)</b> · Built by <a href="https://github.com/Sudhamoy-X">Sudhamoy Das (@Sudhamoy-X)</a> · <a href="mailto:sudhamoy.connect@gmail.com">sudhamoy.connect@gmail.com</a></sub>
+<sub><b>ᴀᴇᴛʜᴇʀ · All-in-One (Web · Chat · Play · Games)</b> · Built by <a href="https://github.com/Sudhamoy-X">Sudhamoy Das (@Sudhamoy-X)</a> · <a href="mailto:sudhamoy.connect@gmail.com">sudhamoy.connect@gmail.com</a></sub>
 
 </div>
