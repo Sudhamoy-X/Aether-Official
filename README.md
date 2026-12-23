@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161920,100:0d1117&height=175&text=Aether%20Browser&fontSize=48&fontColor=f4f5f7&fontAlignY=43&desc=Pure%20Black%20%C2%B7%20Ad%20Free%20%C2%B7%20Official%20Android%20Releases&descSize=16&descColor=9ca3af&descAlignY=66&animation=fadeIn" alt="Aether Browser — Official Android Releases" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161920,100:0d1117&height=175&text=Aether&fontSize=54&fontColor=f4f5f7&fontAlignY=43&desc=All-in-One%20%C2%B7%20Web%20%C2%B7%20Chat%20%C2%B7%20Play%20%C2%B7%20Games&descSize=17&descColor=9ca3af&descAlignY=68&animation=fadeIn" alt="Aether — All-in-One Android App: Web, Chat, Play & Games" width="100%" />
 
 <br />
 
@@ -10,7 +10,7 @@
 
 <br />
 
-**Official release-only distribution channel for [Aether Browser](https://aether-official-app.web.app).**  
+**Official release-only distribution channel for [Aether](https://aether-official-app.web.app) — the pure-black AMOLED all-in-one Android app for Web, Chat, Play & Games.**  
 Every APK published here is signed with the permanent production key and verified with SHA-256 checksums.
 
 </div>
@@ -25,16 +25,15 @@ Every APK published here is signed with the permanent production key and verifie
 
 ---
 
-### Key Features
+### Everything in One App
 
-| Feature | What It Does |
+| Pillar | What It Includes |
 | :--- | :--- |
-| **Ad Shield** | Blocks ads, trackers, pop-ups, and forced redirects across sites and video players. |
-| **Play & Background Audio** | Ad-free video and reliable background audio playback with media controls. |
-| **Together Rooms** | Real-time 6-character rooms for synchronized music, voice, chat, and games. |
-| **Live QR Scanner** | Fast camera, UPI, and gallery image QR scanning right inside the browser. |
-| **Mono Charcoal AMOLED UI** | Pure-black minimalist interface with floating liquid dock and smooth 120Hz gestures. |
-| **Verified In-Place Updates** | Signed updates with SHA-256 verification and zero data loss on upgrade. |
+| **Web** | Fast pure-black AMOLED browsing with **Ad Shield** (ads, trackers, pop-ups & redirect blocking), Live Camera/UPI QR scanner, and smooth liquid dock gestures. |
+| **Chat** | Direct messaging, voice calling, and real-time room chat inside **Together Rooms** with 6-character invite codes. |
+| **Play** | Ad-free video and reliable background audio playback with synchronized listening and floating mini-player controls. |
+| **Games** | Live multiplayer mini-games inside Together Rooms — jump in, voice chat, and play together seamlessly. |
+| **Verified Updates** | Signed in-place upgrades with mandatory SHA-256 integrity checks and zero data loss. |
 
 ---
 
@@ -53,6 +52,7 @@ Always verify that your download matches the official package identity and perma
 
 | Field | Official Value |
 | :--- | :--- |
+| **App** | **Aether** (All-in-One: Web · Chat · Play · Games) |
 | **Package ID** | `com.sudhamoy.aetherbrowser` |
 | **Distribution Repo** | `Sudhamoy-X/Aether-Official` |
 | **Official Website** | `https://aether-official-app.web.app` |
@@ -66,6 +66,6 @@ To report a security issue, please review [SECURITY.md](./SECURITY.md).
 
 <div align="center">
 
-<sub><b>Aether Browser</b> · Built by <a href="https://github.com/Sudhamoy-X">Sudhamoy Das (@Sudhamoy-X)</a> · <a href="mailto:sudhamoy.connect@gmail.com">sudhamoy.connect@gmail.com</a></sub>
+<sub><b>Aether · All-in-One (Web · Chat · Play · Games)</b> · Built by <a href="https://github.com/Sudhamoy-X">Sudhamoy Das (@Sudhamoy-X)</a> · <a href="mailto:sudhamoy.connect@gmail.com">sudhamoy.connect@gmail.com</a></sub>
 
 </div>
