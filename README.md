@@ -1,32 +1,71 @@
-<img width="1672" height="941" alt="1000432221" src="https://github.com/user-attachments/assets/c445b23b-aa37-4dba-8cde-c2dbe8a01cb7" />
-# Aether Browser
+<div align="center">
 
-A modern Android browser focused on a clean browsing experience, useful browsing tools, and user control.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161920,100:0d1117&height=175&text=Aether%20Browser&fontSize=48&fontColor=f4f5f7&fontAlignY=43&desc=Pure%20Black%20%C2%B7%20Ad%20Free%20%C2%B7%20Official%20Android%20Releases&descSize=16&descColor=9ca3af&descAlignY=66&animation=fadeIn" alt="Aether Browser — Official Android Releases" width="100%" />
 
-## Release
+<br />
 
-The latest planned release
+[![Official Website](https://img.shields.io/badge/Official_Website-aether--official--app.web.app-101113?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1c1e24)](https://aether-official-app.web.app)
+[![Latest Release](https://img.shields.io/github/v/release/Sudhamoy-X/Aether-Official?style=for-the-badge&logo=android&logoColor=white&label=Latest%20Release&color=f4f5f7&labelColor=1c1e24)](https://github.com/Sudhamoy-X/Aether-Official/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-1c1e24?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sudhamoy-X/Aether-Official/releases/latest)
 
-- Platform: Android
-- Package format: APK
+<br />
 
-## Download
+**Official release-only distribution channel for [Aether Browser](https://aether-official-app.web.app).**  
+Every APK published here is signed with the permanent production key and verified with SHA-256 checksums.
 
-Download the APK from the **Releases** section of this repository:
-
-https://github.com/Sudhamoy-X/Aether-Browser/releases
-
-## Installation
-
-1. Download the APK from the release page.
-2. Open the downloaded APK on your Android device.
-3. If Android asks, allow installation from that source.
-4. Follow the installation instructions.
-
-## Developer
-
-**Crafted by Sudhamoy**
+</div>
 
 ---
 
-*Features and compatibility depend on the specific APK build attached to each release.*
+### Download
+
+- **Official Website (recommended):** **[aether-official-app.web.app](https://aether-official-app.web.app)**
+- **Permanent Latest APK:** **[Download `app.apk`](https://github.com/Sudhamoy-X/Aether-Official/releases/latest/download/app.apk)**
+- **All Verified Releases:** **[GitHub Releases](https://github.com/Sudhamoy-X/Aether-Official/releases)**
+
+---
+
+### Key Features
+
+| Feature | What It Does |
+| :--- | :--- |
+| **Ad Shield** | Blocks ads, trackers, pop-ups, and forced redirects across sites and video players. |
+| **Play & Background Audio** | Ad-free video and reliable background audio playback with media controls. |
+| **Together Rooms** | Real-time 6-character rooms for synchronized music, voice, chat, and games. |
+| **Live QR Scanner** | Fast camera, UPI, and gallery image QR scanning right inside the browser. |
+| **Mono Charcoal AMOLED UI** | Pure-black minimalist interface with floating liquid dock and smooth 120Hz gestures. |
+| **Verified In-Place Updates** | Signed updates with SHA-256 verification and zero data loss on upgrade. |
+
+---
+
+### Quick Install
+
+1. Download the latest **`app.apk`** (or versioned `Aether-Browser-vX.Y.Z.apk`) from the links above.
+2. Open the APK on your Android device (**Android 7.0+ / API 24+**).
+3. Allow installation from that source if prompted once by Android.
+4. Install and launch — future updates install cleanly in place without losing your data.
+
+---
+
+### Authenticity & Verification
+
+Always verify that your download matches the official package identity and permanent signing certificate:
+
+| Field | Official Value |
+| :--- | :--- |
+| **Package ID** | `com.sudhamoy.aetherbrowser` |
+| **Distribution Repo** | `Sudhamoy-X/Aether-Official` |
+| **Official Website** | `https://aether-official-app.web.app` |
+| **Signing Cert SHA-256** | `8dcdb022d83917f114141d2cbe0605e80f72737ca1b4f19f4a6e7b9b33889c69` |
+
+Each release also includes `app.apk.sha256`, the versioned `.sha256` checksum, and `latest.json` for automated integrity checks.
+
+To report a security issue, please review [SECURITY.md](./SECURITY.md).
+
+---
+
+<div align="center">
+
+<sub><b>Aether Browser</b> · Built by <a href="https://github.com/Sudhamoy-X">Sudhamoy Das (@Sudhamoy-X)</a> · <a href="mailto:sudhamoy.connect@gmail.com">sudhamoy.connect@gmail.com</a></sub>
+
+</div>
