@@ -66,6 +66,6 @@ To report a security issue, please review [SECURITY.md](./SECURITY.md).
 
 <div align="center">
 
-<sub><b>ᴀᴇᴛʜᴇʀ · All-in-One (Web · Chat · Play · Games)</b> · Built by <a href="https://github.com/Sudhamoy-X">Sudhamoy Das (@Sudhamoy-X)</a> · <a href="mailto:sudhamoy.connect@gmail.com">sudhamoy.connect@gmail.com</a></sub>
+<sub><b>ᴀᴇᴛʜᴇʀ · All-in-One (Web · Chat · Play · Games)</b> · Built by <a href="https://github.com/Sudhamoy-X">ꜱᴜᴅʜᴀᴍᴏʏ (@Sudhamoy-X)</a> · <a href="mailto:sudhamoy.connect@gmail.com">sudhamoy.connect@gmail.com</a></sub>
 
 </div>
